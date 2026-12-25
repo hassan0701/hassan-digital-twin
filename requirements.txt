@@ -1,5 +1,5 @@
 openai
 python-dotenv
 requests
-gradio
-tzdata
+fastapi
+uvicorn
